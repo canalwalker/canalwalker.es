@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo canalwalker</title>
+<link rel="icon" href="img/logo-canalwalker.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f4f1ec;--card:#fff;--line:#ddd7cd;--ink:#20252A}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Jost,system-ui,sans-serif;background:var(--paper);color:var(--ink);padding:40px 16px;font-weight:300}
+  main{max-width:1080px;margin:auto}
+  h1{font-weight:500;font-size:28px;margin-bottom:6px}
+  .lead{color:#6f6a62;margin-bottom:32px;max-width:64ch;line-height:1.5}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px}
+  figure{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+  .art{min-height:240px;display:grid;place-items:center;padding:28px;flex:1}
+  .lg{width:100%;max-width:300px;height:auto;display:block}
+  figcaption{border-top:1px solid var(--line);padding:12px 16px;font-size:14px;color:#6f6a62;background:#fbf9f6}
+  figcaption b{color:var(--ink);font-weight:500}
+  .h{display:flex;align-items:flex-end;gap:14px}
+  .h .lg{width:120px;flex:none}
+  .h span{font-size:26px;line-height:1;margin-bottom:4px;font-weight:400}
+  .h i{font-style:normal;color:#C8321F}
+  .v{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+  .v .lg{width:190px}
+  .v .t1{letter-spacing:.4em;font-size:14px}
+  .v .t2{font-size:28px;font-weight:500;color:#7F7F7F;letter-spacing:.06em;line-height:1.0}
+  .v .t2 i{font-style:normal;color:#E53B24}
+  .sw{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+  .sw div{flex:1 1 150px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fbf9f6;font-size:13px}
+  .sw span{display:block;height:60px}
+  .sw p{padding:8px 10px}
+</style>
+</head>
+<body>
+<svg id="symhost" width="0" height="0" style="position:absolute" aria-hidden="true"></svg>
+<script>fetch("img/logo-canalwalker.svg").then(r=>r.text()).then(t=>{const d=new DOMParser().parseFromString(t,"image/svg+xml").documentElement;const sym=document.createElementNS("http://www.w3.org/2000/svg","symbol");sym.id="mk";sym.setAttribute("viewBox",d.getAttribute("viewBox"));d.querySelectorAll("path").forEach(p=>{const c=p.getAttribute("class");p.removeAttribute("class");p.setAttribute("style","fill:var(--"+c+","+({"cw-r":"#E53B24","cw-y":"#FCEA0A","cw-g":"#34CC67","cw-k":"#20252A"})[c]+")");sym.appendChild(p)});document.getElementById("symhost").appendChild(sym)});</script>
+<main>
+  <h1>canalwalker · logo y variantes</h1>
+  <p class="lead">Logo original a mano alzada, ahora en vector: la «w» invertida forma dos casas (roja y amarilla) y, al lado, el árbol, todo sobre la línea de suelo. Se puede ampliar sin perder calidad y cambiar de color para cada uso.</p>
+  <div class="grid">
+    <figure><div class="art"><svg viewBox="0 0 2576 1192" class="lg"><use href="#mk"/></svg></div><figcaption><b>1 · Original a color</b> — uso principal.</figcaption></figure>
+    <figure><div class="art"><div class="h"><svg viewBox="0 0 2576 1192" class="lg"><use href="#mk"/></svg><span>canalwalker<i>.es</i></span></div></div><figcaption><b>2 · Horizontal con nombre</b> — cabecera de la web, firma de correo.</figcaption></figure>
+    <figure><div class="art"><div class="v"><svg viewBox="0 0 2576 1192" class="lg"><use href="#mk"/></svg><div class="t1">arquitecto</div><div class="t2">RODRIGO<br><i>C</i>ANAL<br>ARRIBAS</div></div></div><figcaption><b>3 · Vertical arquitecto</b> — web de arquitectura, carteles de obra, memorias.</figcaption></figure>
+    <figure><div class="art" style="background:#20252A"><svg viewBox="0 0 2576 1192" class="lg" style="--cw-k:#f4f1ec"><use href="#mk"/></svg></div><figcaption><b>4 · Negativo</b> — fondos oscuros y fotografías.</figcaption></figure>
+    <figure><div class="art"><svg viewBox="0 0 2576 1192" class="lg" style="--cw-r:#20252A;--cw-y:#9a9a9a;--cw-g:#5a5f63"><use href="#mk"/></svg></div><figcaption><b>5 · Escala de grises</b> — planos e impresión en blanco y negro.</figcaption></figure>
+    <figure><div class="art"><svg viewBox="0 0 2576 1192" class="lg" style="--cw-r:#AF0611;--cw-y:#7F7F7F;--cw-g:#20252A"><use href="#mk"/></svg></div><figcaption><b>6 · Sobrio (colores 2018)</b> — rojo, gris y negro de tu tarjeta de arquitecto.</figcaption></figure>
+    <figure><div class="art"><svg viewBox="0 0 2576 1192" class="lg" style="--cw-r:none;--cw-y:none;--cw-g:none"><use href="#mk"/></svg></div><figcaption><b>7 · Solo trazo</b> — sellos, grabados, marca de agua.</figcaption></figure>
+    <figure><div class="art" style="background:#E53B24"><svg viewBox="0 0 2576 1192" class="lg" style="--cw-r:#f4f1ec;--cw-y:#FCEA0A;--cw-g:#34CC67"><use href="#mk"/></svg></div><figcaption><b>8 · Sobre rojo</b> — avatar de redes, portada de documentos.</figcaption></figure>
+  </div>
+  <div class="sw">
+    <div><span style="background:#E53B24"></span><p><b>Rojo casa</b><br>#E53B24</p></div>
+    <div><span style="background:#FCEA0A"></span><p><b>Amarillo casa</b><br>#FCEA0A</p></div>
+    <div><span style="background:#34CC67"></span><p><b>Verde árbol</b><br>#34CC67</p></div>
+    <div><span style="background:#20252A"></span><p><b>Trazo</b><br>#20252A</p></div>
+  </div>
+</main>
+</body>
+</html>
