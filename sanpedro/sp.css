@@ -93,3 +93,4 @@ figcaption b{color:var(--ink);font-weight:500}
 .visor button{position:absolute;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;padding:16px;font-family:Jost,sans-serif;font-weight:300}
 .visor .x{top:4px;right:8px}.visor .a{left:4px;top:50%;transform:translateY(-50%)}.visor .s{right:4px;top:50%;transform:translateY(-50%)}
 @media (max-width:720px){.doc{grid-template-columns:1fr}.texto p{text-align:left}}
+section > .lead{margin-bottom:26px}
