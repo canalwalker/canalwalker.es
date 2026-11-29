@@ -63,6 +63,7 @@ while i<len(o)-2:
     x=re.sub('<[^>]+>','',o[i]).strip()
     if x.startswith('Capítulo'):
         t=re.sub('<[^>]+>','',o[i+1]).strip()
+        if t.startswith('Art.'): out.append(f'<h3>{e(x.split()[0])} {e(x.split()[1].lower())}</h3>'); i+=1; continue
         out.append(f'<h3>{e(x.split()[0])} {e(x.split()[1].lower())}<small>{e(t.capitalize())}</small></h3>'); i+=2; continue
     if x in ('HORNOS','DISPOSICIÓN ADICIONAL'): out.append(f'<h3>{e(x.capitalize())}</h3>'); i+=1; continue
     if i>=189: out.append(f'<p class="firma">{o[i]}</p>'); i+=1; continue
