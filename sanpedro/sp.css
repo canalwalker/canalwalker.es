@@ -1,7 +1,10 @@
 /* San Pedro de Latarce · estilos comunes (versión 2026) */
 :root{
   --paper:#f6f3ee; --card:#fffdf9; --ink:#20252A; --muted:#6f6a62; --line:#ddd6ca;
-  --azul:#2F78C4; --ocre:#B07A1E; --teal:#5E9E9B; --oro:#F2B632; --rojo:#C8321F;
+  /* colores del escudo */
+  --lavanda:#777197; --oro:#F9C203; --gris:#949494; --uva:#8F5470;
+  --naranja:#E67742; --rojo:#D8261C; --castillo:#C4BE68;
+  --ocre:#8F5470; --teal:#777197;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -13,12 +16,15 @@ img{max-width:100%;display:block}
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .top .in{max-width:1120px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none}
-.marca img{height:40px;width:auto}
+.marca img{height:44px;width:auto}
 .marca b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:22px;line-height:1}
 .tabs{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-size:15px}
 .tabs a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:2px solid transparent}
 .tabs a:hover{color:var(--ink)}
 .tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--oro)}
+.tabs a:hover{border-bottom-color:var(--lavanda)}
+/* franja heráldica bajo la cabecera */
+.top::after{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--gris) 0 33%,var(--oro) 33% 66%,var(--lavanda) 66%)}
 
 /* contenido */
 main{max-width:1120px;margin:auto;padding:0 16px}
