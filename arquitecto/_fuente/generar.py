@@ -45,7 +45,7 @@ def page(fn, title, body, cur=None, depth=0, desc=None):
 </main>
 <footer><div class="in">
   <a href="{r}../" class="vuelta"><img src="{r}../img/logo-canalwalker.svg" alt="">canalwalker</a>
-  <span class="grow">Plaza Mayor, 3 · 47851 San Pedro de Latarce (Valladolid)</span>
+  <span class="grow">Plaza Mayor, 3 · 47851 San Pedro de Latarce (Valladolid) · <a href="https://rodrigocanalarribas.wixsite.com/arquitectura">ver la web anterior (Wix)</a></span>
   <span><a href="mailto:canalwalker@gmail.com">canalwalker@gmail.com</a> · 630 11 68 41</span>
 </div></footer>
 <script src="{r}arq.js" defer></script>
