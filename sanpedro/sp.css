@@ -1,0 +1,38 @@
+/* San Pedro de Latarce · estilos comunes (versión 2026) */
+:root{
+  --paper:#f6f3ee; --card:#fffdf9; --ink:#20252A; --muted:#6f6a62; --line:#ddd6ca;
+  --azul:#2F78C4; --ocre:#B07A1E; --teal:#5E9E9B; --oro:#F2B632; --rojo:#C8321F;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:300;font-size:18px;line-height:1.65}
+a{color:inherit}
+img{max-width:100%;display:block}
+
+/* cabecera y pestañas */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1120px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca img{height:40px;width:auto}
+.marca b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:22px;line-height:1}
+.tabs{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-size:15px}
+.tabs a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:2px solid transparent}
+.tabs a:hover{color:var(--ink)}
+.tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--oro)}
+
+/* contenido */
+main{max-width:1120px;margin:auto;padding:0 16px}
+.kicker{letter-spacing:.28em;font-size:13px;text-transform:uppercase;color:var(--ocre)}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(44px,8vw,92px);line-height:.95}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(30px,4.5vw,44px);line-height:1.05}
+h3{font-weight:500;font-size:20px}
+.lead{color:var(--muted);font-size:19px;max-width:60ch}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.prox{background:var(--card);border:1px dashed var(--line);padding:28px;color:var(--muted)}
+
+/* pie */
+footer{border-top:1px solid var(--line);margin-top:40px;color:var(--muted);font-size:14px}
+footer .in{max-width:1120px;margin:auto;padding:26px 16px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}
+footer img{height:30px;width:auto}
+footer .grow{flex:1}
+@media (max-width:720px){.tabs{margin-left:0;font-size:14px;gap:2px 14px}}

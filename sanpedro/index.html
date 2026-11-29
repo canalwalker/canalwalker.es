@@ -1,4 +1,107 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><title>San Pedro de Latarce</title>
-<meta http-equiv="refresh" content="0; url=inicio.htm"></head>
-<body><p><a href="inicio.htm">San Pedro de Latarce</a></p></body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+<title>Inicio · San Pedro de Latarce</title>
+<meta name="description" content="San Pedro de Latarce (Valladolid): el pueblo, documentos, lugares y paisajes, fotos.">
+<link rel="icon" href="2003/escudo.gif">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sp.css">
+<style>
+.hero{position:relative;min-height:min(78vh,640px);display:flex;align-items:flex-end;color:#fff;margin:0 -16px;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,15,.05) 20%,rgba(20,18,15,.78) 70%)}
+.hero .t{position:relative;z-index:1;padding:40px 32px;max-width:900px}
+.hero .kicker{color:var(--oro);text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.hero h1{margin:10px 0 12px}
+.hero p{font-size:19px;max-width:52ch;opacity:.92}
+.hero small{display:block;margin-top:14px;font-size:13px;opacity:.75;font-style:italic}
+.rosa{display:grid;grid-template-columns:1fr minmax(220px,300px) 1fr;gap:28px;align-items:center}
+.escudo{position:relative;display:grid;place-items:center}
+.escudo::before{content:"";position:absolute;width:118%;aspect-ratio:1;border-radius:50%;background:var(--teal);opacity:.22}
+.escudo img{position:relative;width:62%;filter:drop-shadow(0 6px 10px rgba(0,0,0,.18))}
+.col{display:flex;flex-direction:column;gap:18px}
+.card{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line);padding:10px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 0 -3px var(--oro)}
+.card img{width:96px;height:72px;object-fit:cover}
+.card b{display:block;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:24px;line-height:1.1}
+.card span{font-size:14px;color:var(--muted)}
+.col.izq .card{grid-template-columns:1fr 96px;text-align:right}
+.col.izq .card img{order:2}
+.visita{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.visita .mosaico{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.visita .mosaico img{aspect-ratio:1;object-fit:cover;width:100%}
+.btn{display:inline-block;margin-top:18px;padding:10px 18px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:15px;letter-spacing:.04em}
+.btn:hover{background:var(--ocre)}
+@media (max-width:860px){.rosa{grid-template-columns:1fr}.escudo{order:-1;max-width:260px;margin:auto}.col.izq .card{grid-template-columns:96px 1fr;text-align:left}.col.izq .card img{order:0}.visita{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="marca" href="./"><img src="2003/escudo.gif" alt=""><b>San Pedro de Latarce</b></a>
+  <nav class="tabs" aria-label="Secciones">
+    <a href="elpueblo.html">El pueblo</a>
+    <a href="documentos.html">Documentos</a>
+    <a href="empresas.html">Empresas y oficios</a>
+    <a href="lugares.html">Lugares y paisajes</a>
+    <a href="datos.html">Datos y estadísticas</a>
+    <a href="visita.html">Visita fugaz</a>
+  </nav>
+</div></header>
+<main>
+  <div class="hero">
+    <img src="2003/Fotos/atardecejuntoalcastillo.jpg" alt="Atardecer junto al castillo de San Pedro de Latarce">
+    <div class="t">
+      <div class="kicker">Tierra de Campos · Valladolid</div>
+      <h1>San Pedro<br>de Latarce</h1>
+      <p>La villa junto al río Sequillo: su historia, sus documentos, sus lugares y paisajes, y una visita fugaz por sus calles.</p>
+      <small>Atardece junto al castillo. Esta foto también es de San Pedro, como todas las que aparecen en esta página.</small>
+    </div>
+  </div>
+
+  <section style="border-top:0">
+    <div class="rosa">
+      <div class="col izq">
+        <a class="card" href="elpueblo.html"><img src="2003/elpueblofoto.JPG" alt=""><div><b>El pueblo</b><span>Fotos aéreas y planos</span></div></a>
+        <a class="card" href="documentos.html"><img src="2003/calle_cesar_silio.jpg" alt=""><div><b>Documentos</b><span>Geografía e historia (1928) y ordenanzas (1908)</span></div></a>
+        <a class="card" href="empresas.html"><img src="2003/carro2.jpg" alt=""><div><b>Empresas y oficios</b><span>Quién es quién en San Pedro</span></div></a>
+      </div>
+      <div class="escudo"><img src="2003/escudo.gif" alt="Escudo de San Pedro de Latarce"></div>
+      <div class="col">
+        <a class="card" href="lugares.html"><img src="2003/villias.jpg" alt=""><div><b>Lugares y paisajes</b><span>Las Vilias y la ermita de la Bóveda</span></div></a>
+        <a class="card" href="datos.html"><img src="2003/puebloslimitrofespicture.JPG" alt=""><div><b>Datos y estadísticas</b><span>Población, término y entorno</span></div></a>
+        <a class="card" href="visita.html"><img src="2003/Fotos/TN_plazadelAtrio.JPG" alt=""><div><b>Visita fugaz</b><span>Un paseo en fotos por el pueblo</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="visita">
+      <div>
+        <div class="kicker">Visita fugaz</div>
+        <h2>Un paseo por sus calles</h2>
+        <p class="lead" style="margin-top:12px">El ayuntamiento, la plaza Mayor, el castillo desde el Bruñil, el Pozo Bueno, el río y las nevadas: San Pedro en una treintena de fotografías.</p>
+        <a class="btn" href="visita.html">Empezar la visita</a>
+      </div>
+      <div class="mosaico">
+        <img src="2003/Fotos/TN_elayuntamiento.JPG" alt=""><img src="2003/Fotos/TN_castillovistaaerea.JPG" alt=""><img src="2003/Fotos/TN_plazaSantiagoAlba.JPG" alt="">
+        <img src="2003/Fotos/TN_elpozobueno.JPG" alt=""><img src="2003/Fotos/TN_tambiennieva.JPG" alt=""><img src="2003/Fotos/TN_vistadelpuenteyelcastillo.JPG" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>¿Tienes algo que aportar?</h2>
+    <p class="lead" style="margin-top:12px">Fotos antiguas, documentos, datos o tu negocio para «Empresas y oficios»: escríbeme y lo añadimos.</p>
+    <a class="btn" href="mailto:canalwalker@gmail.com">canalwalker@gmail.com</a>
+  </section>
+</main>
+<footer><div class="in">
+  <a href="../"><img src="../img/logo-canalwalker.svg" alt="canalwalker"></a>
+  <span class="grow">Una página de <a href="../">canalwalker.es</a> · <a href="2003/inicio.htm">ver la web original de 2003</a></span>
+  <span><a href="mailto:canalwalker@gmail.com">canalwalker@gmail.com</a></span>
+</div></footer>
+</body>
+</html>
