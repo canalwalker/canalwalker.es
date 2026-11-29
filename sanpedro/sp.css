@@ -42,3 +42,54 @@ footer .in{max-width:1120px;margin:auto;padding:26px 16px;display:flex;flex-wrap
 footer img{height:30px;width:auto}
 footer .grow{flex:1}
 @media (max-width:720px){.tabs{margin-left:0;font-size:14px;gap:2px 14px}}
+
+/* páginas de contenido (2026) */
+.intro{border-top:0;padding:48px 0 28px}
+.intro .lead{margin-top:16px}
+.mt{color:var(--muted);font-size:15px;margin-top:18px}
+section h2{margin-bottom:22px}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.45}
+figcaption b{color:var(--ink);font-weight:500}
+.gal2{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px 20px}
+.gal2.c4{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin-bottom:34px}
+.gal2 a{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--card);border:1px solid var(--line);cursor:zoom-in}
+.gal2 img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal2 a:hover img{transform:scale(1.03)}
+.gal3{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px 14px}
+.gal3 a{display:block;aspect-ratio:1;overflow:hidden;cursor:zoom-in}
+.gal3 img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal3 a:hover img{transform:scale(1.04)}
+.docs{display:grid;gap:22px;border-top:0;padding-top:8px}
+.doc{display:grid;grid-template-columns:240px 1fr;gap:26px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--oro);padding:14px}
+.doc:nth-child(2){border-left-color:var(--lavanda)}
+.doc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.doc h2{margin:6px 0 10px;font-size:clamp(26px,3.4vw,34px)}
+.doc p{color:var(--muted);font-size:16px}
+.doc:hover h2{color:var(--uva)}
+.texto{max-width:70ch;margin:0 auto;padding:10px 0 30px;font-size:18px}
+.texto p{margin:0 0 1em;text-align:justify;hyphens:auto}
+.texto h2{margin:1.6em 0 .6em;color:var(--uva)}
+.texto h3{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:500;margin:1.4em 0 .4em}
+.texto h3 small{display:block;font-family:Jost,sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.texto .verso{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:20px;text-align:left;padding-left:22px;border-left:3px solid var(--oro);color:#4a4740}
+.texto .firma{text-align:right;font-style:italic;color:var(--muted)}
+.doc-fig{max-width:760px;margin:0 auto 28px}
+.doc-fig img{width:100%}
+.volver{max-width:70ch;margin:0 auto 20px;font-size:15px}
+.aviso{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--oro);padding:26px 28px}
+.aviso h2{margin-bottom:12px}
+.aviso p{color:var(--muted);max-width:62ch}
+.btn{display:inline-block;margin:16px 8px 0 0;padding:10px 18px;background:var(--lavanda);color:#fff;text-decoration:none;font-size:15px;letter-spacing:.03em}
+.btn:hover{background:var(--uva)}
+.datos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.datos div{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.datos b{display:block;font-weight:400;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.datos span{font-family:"Cormorant Garamond",serif;font-size:26px}
+.visor{position:fixed;inset:0;background:rgba(18,20,22,.94);display:none;align-items:center;justify-content:center;z-index:50;flex-direction:column}
+.visor.on{display:flex}
+.visor img{max-width:94vw;max-height:84vh;object-fit:contain}
+.visor p{color:#ddd;font-size:14px;margin-top:10px;max-width:80ch;text-align:center;padding:0 16px}
+.visor button{position:absolute;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;padding:16px;font-family:Jost,sans-serif;font-weight:300}
+.visor .x{top:4px;right:8px}.visor .a{left:4px;top:50%;transform:translateY(-50%)}.visor .s{right:4px;top:50%;transform:translateY(-50%)}
+@media (max-width:720px){.doc{grid-template-columns:1fr}.texto p{text-align:left}}
